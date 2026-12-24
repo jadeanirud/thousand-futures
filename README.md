@@ -1,5 +1,5 @@
 # thousand-futures
-Try: "Stress-testing a Monte Carlo stock model against reality. Why it missed a 60% crash, and what the drift had to do with it.
+Stress-testing a Monte Carlo stock model against reality: why it missed a 60% crash, and what happened when I tested it on ten stocks.
 
 
 ## What I found
